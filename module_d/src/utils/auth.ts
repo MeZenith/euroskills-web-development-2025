@@ -6,7 +6,7 @@ export const auth = reactive({
   username: localStorage.getItem('username') || ''
 })
 
-export function setAuth({ token, role, username }) {
+export function setAuth({ token, role, username }: { token: string; role: string; username: string }) {
   auth.token = token
   auth.role = role
   auth.username = username

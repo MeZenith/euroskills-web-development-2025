@@ -1,17 +1,20 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import { auth } from '../utils/auth';
 import MapView from '@/view/MapView.vue';
-import AlretsView from '@/view/AlretsView.vue';
+import AlretsView from '@/view/AlertsView.vue';
 import LoginView from '@/view/LoginView.vue';
 import ForbiddenView from '@/view/ForbiddenView.vue';
-import path from 'path';
-
+import LogsView from '@/view/LogsView.vue';
 const routes = [
-  {path: '/' ,compopent: MapView},
-  {path: '/turbines/:id' ,compopent: MapView},
+  {path: '/' ,component: MapView},
+  {path: '/login' ,component: LoginView},
+  {path: '/forbidden' ,component: ForbiddenView},
+  {path: '/turbines/:id' ,component: MapView},
+  {path: '/turbines/:id/actions', component: AlretsView},
+  {path: '/turbines/:id/logs', component: LogsView},
   {
     path: '/alerts',
-    compopent: AlretsView,
+    component: AlretsView,
     meta: {requiresAuth: true, roles: ['operator','admin']}
   },
 ]
@@ -22,7 +25,8 @@ const router = createRouter({
 })
 
 router.beforeEach((to) =>{
-  if(toString.meta.requiresAuth){
+  if(to.meta.requiresAuth){
+    const roles = to.meta.roles as string[] | undefined
     if (!auth.token) {
       return { path: '/login', query: { redirect: to.fullPath } }
     }

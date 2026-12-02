@@ -1,12 +1,8 @@
 <script setup lang="ts">
 import { useRouter, useRoute } from 'vue-router'
-
+import { auth,clearAuth } from './utils/auth'
 const router = useRouter()
 const route = useRoute()
-
-const turbineId = route.params.id
-
-router.push(route.query.redirect || '/')
 </script>
 
 <template>
