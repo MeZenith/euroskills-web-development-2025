@@ -1,0 +1,299 @@
+.page-banner--investors {
+    background-image: url("../media-files/images/shaun-dakin-nY_RHD44e_o-unsplash.jpg");
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(16px, 2vw, 24px);
+}
+
+.option-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: clamp(20px, 2.4vw, 28px);
+    background-color: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+}
+
+.option-card p {
+    font-size: 0.96rem;
+    color: var(--muted);
+}
+
+.card-list {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+}
+
+.card-list li {
+    position: relative;
+    padding-left: 18px;
+}
+
+.card-list li::before {
+    content: "";
+    position: absolute;
+    top: 0.6em;
+    left: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: var(--accent);
+}
+
+.form-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+    gap: clamp(24px, 3.4vw, 56px);
+    align-items: start;
+}
+
+.form-aside h2 {
+    max-width: 20ch;
+}
+
+.form-card {
+    padding: clamp(20px, 3vw, 36px);
+    background-color: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.form-card h2 {
+    font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.6rem);
+}
+
+.form-card > p {
+    margin-top: 10px;
+    font-size: 0.95rem;
+    color: var(--muted);
+}
+
+.fieldset {
+    margin: 28px 0 0;
+    padding: 0;
+    border: 0;
+}
+
+.legend {
+    margin: 0 0 14px;
+    padding: 0;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.field-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 20px;
+}
+
+.field {
+    min-width: 0;
+}
+
+.field--full {
+    grid-column: 1 / -1;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--ink-soft);
+}
+
+.field input,
+.field select {
+    width: 100%;
+    min-height: 48px;
+    padding: 11px 14px;
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    background-color: var(--white);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.98rem;
+}
+
+.field input:focus-visible,
+.field select:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+    border-color: var(--ocean);
+}
+
+.field input[type="file"] {
+    padding: 8px 10px;
+    font-size: 0.92rem;
+}
+
+.hint {
+    display: block;
+    margin-top: 7px;
+    font-size: 0.83rem;
+    color: var(--muted);
+}
+
+.field-error {
+    display: block;
+    margin-top: 7px;
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: var(--danger);
+}
+
+.field-error[hidden] {
+    display: none;
+}
+
+.option-list {
+    display: grid;
+    gap: 10px;
+}
+
+.option {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    cursor: pointer;
+}
+
+.option input {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    margin: 16px 0 0;
+    accent-color: var(--ocean);
+    cursor: pointer;
+}
+
+.option-body {
+    flex: 1;
+    display: grid;
+    gap: 3px;
+    padding: 13px 16px;
+    border: 1px solid var(--line-strong);
+    border-radius: 12px;
+    background-color: var(--white);
+}
+
+.option:hover .option-body {
+    border-color: var(--ocean);
+}
+
+.option input:checked + .option-body {
+    border-color: var(--ocean);
+    background-color: var(--ocean-tint);
+}
+
+.option-title {
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.option-text {
+    font-size: 0.88rem;
+    color: var(--muted);
+}
+
+.panel {
+    margin-top: 16px;
+    padding: clamp(14px, 2vw, 20px);
+    border: 1px dashed var(--line-strong);
+    border-radius: 12px;
+    background-color: var(--paper);
+}
+
+.panel[hidden] {
+    display: none;
+}
+
+.panel-title {
+    margin: 0 0 14px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 26px;
+    font-size: 0.92rem;
+    color: var(--muted);
+    cursor: pointer;
+}
+
+.consent input {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    margin: 2px 0 0;
+    accent-color: var(--ocean);
+    cursor: pointer;
+}
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 20px;
+    margin-top: 26px;
+}
+
+.form-actions p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.form-status {
+    margin-top: 18px;
+    padding: 14px 16px;
+    border: 1px solid #b7dcc8;
+    border-radius: 12px;
+    background-color: #f1faf4;
+    color: #1f5138;
+    font-size: 0.95rem;
+}
+
+.form-status[hidden] {
+    display: none;
+}
+
+@media (max-width: 1040px) {
+    .options-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .form-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .field-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 680px) {
+    .options-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
